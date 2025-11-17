@@ -1,0 +1,1 @@
+Place your .pdf files into the /pdfs folder. Example filename: meditation-flamme-verte.pdf
